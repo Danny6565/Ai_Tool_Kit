@@ -33,6 +33,7 @@
 | **Grammarly** | AI writing assistant for grammar, tone, and clarity | Editing, proofreading | [grammarly.com](https://grammarly.com) |
 | **Jasper** | AI writing tool tailored for marketing content | Marketing copy, blogs | [jasper.ai](https://jasper.ai) |
 | **Copy.ai** | AI copywriting for ads, emails, and product descriptions | Short-form marketing copy | [copy.ai](https://copy.ai) |
+| **Sofia** | Draft captions from photos and schedule posts via WhatsApp | Local business social posts | [sofia-post.com](https://www.sofia-post.com/en) |
 
 ### 💡 Tips for Writing Tools
 - **Be specific with your prompt** — instead of "write a blog post", say "write a 500-word blog post for a beginner audience about X"
